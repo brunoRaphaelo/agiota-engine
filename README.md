@@ -80,7 +80,7 @@ Tela do Poker Client
 # Clonar e configurar ambiente
 git clone <repo>
 cd agiota_engine
-python -m venv .venv
+python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 
